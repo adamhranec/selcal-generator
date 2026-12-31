@@ -1,0 +1,9 @@
+{
+  "name": "SELCAL Generator",
+  "short_name": "SELCAL",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101923",
+  "theme_color": "#101923",
+  "description": "Offline-capable aviation SELCAL audio tone generator."
+}
